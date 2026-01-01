@@ -16,7 +16,7 @@ const App = () => {
     title="Why Choose Us" description="we make online shopping safe, simple, and rewarding with top notch products, fast delivery and customer first service" 
    ctaTitle="Learn More" srcImg="/assets/first-feature.png" />
 
-     <FeatureSection className="flex-row-reverse ml-24 mr-24"
+     <FeatureSection className="flex-row-reverse ml-24 mr-24 max-sm:ml-0 max-sm:mr-0 max-sm:flex"
       title="Shop By Category" description="Find Everything you need with just a  few Clicks" 
       ctaTitle="Browse Category" srcImg=" /assets/second.png"  />
 
@@ -24,7 +24,7 @@ const App = () => {
      title=" Trending Right Now" description=" Discover what's hot? Shop the products everyone is loving today "
       ctaTitle="View Best sellers" srcImg="/assets/third.png"  />
 
-      <FeatureSection className="flex-row-reverse ml-24 mr-24" 
+      <FeatureSection className="flex-row-reverse ml-24 mr-24 max-sm:ml-0 max-sm:mr-0 max-sm:flex" 
        title="Limited Time Deals" description="Grab exclusive Discounts and special offers before they are gone"
         ctaTitle=" Shop Deals" srcImg="/assets/four.png"  />
 

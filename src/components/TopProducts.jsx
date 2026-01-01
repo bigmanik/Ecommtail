@@ -23,10 +23,11 @@ const TopProducts = () =>{
             {products.map((prod) => {
                 return( 
                      <div key={prod.title}
-                      className="max-w-70 min-w-70 h-80 flex flex-col items-center justify-center whitespace-nowrap bg-wild-sand p-4 rounded-lg">
+                      className="max-w-70 min-w-70 h-80 flex flex-col
+                       items-center justify-center whitespace-nowrap bg-wild-sand p-4 rounded-lg ">
                          <img src={prod.thumbnail}
                                 alt={prod.title}
-                                className="w-full h-full object-fit">
+                                className="w-full h-full object-fit ">
                 </img>
                 <span>{prod.title}</span>
                  <span className="font-medium">{prod.price}</span>
